@@ -1,0 +1,1 @@
+SELECT Job, COUNT(*) FROM bank GROUP BY Job;
